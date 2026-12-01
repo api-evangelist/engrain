@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Engrain provides geospatial mapping and data intelligence solutions for multifamily property management. Its product suite includes SightMap for interactive renter engagement, TouchTour for leasing success, and Asset Intelligence for asset management insights. The company focuses on delivering location‑based services, pricing transparency, and integration capabilities to help property owners and managers make informed decisions about leasing, marketing, and operations.
+Engrain provides geospatial mapping and data intelligence solutions for multifamily property management. Their products, including SightMap, TouchTour, and Asset Intelligence, enable real‑time unit availability, interactive renter engagement, and advanced analytics for owners and managers of millions of apartment units. Engrain powers integrations with platforms like Microsoft Power BI and offers APIs for developers to embed mapping, leasing, and asset‑management capabilities into custom applications.
 
-**Areas:** Company · RealEstate · PropertyManagement · Geospatial · SaaS
+**Areas:** Real Estate · Property Management · Geospatial Mapping · SaaS · APIs
 
 ## Engrain on APIs.io
 
 Everything profiled for Engrain is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/engrain/](https://apis.io/providers/engrain/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Engrain API](https://apis.io/apis/engrain/engrain-api/) — Engrain developer API hub as described on the API & Developers page. No machine‑readable contract was found.
 
 ### Published properties
 
@@ -88,27 +92,24 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.engrain.com)
-- [Documentation](https://www.engrain.com/sightmap)
-- [Getting started](https://www.engrain.com/sightmap/fee-transparency)
-- [API reference](https://www.engrain.com/sightmap/api-developers)
 - [Pricing](https://www.engrain.com/sightmap/pricing)
-- [Support](https://engrain.my.site.com/helpcenter/s/)
-- [Blog](https://www.engrain.com/resources/whats-new)
+- [Support](https://support.engrain.com)
+- [Changelog](https://www.engrain.com/resources/whats-new)
 - [Compliance](https://trust.engrain.com/)
 - [Terms of service](https://www.engrain.com/terms-of-service)
 - [Privacy policy](https://www.engrain.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 22.4** — emerging · rubric 0.30.0 · scored 2026-12-01
+**Kin Score 16.2** — emerging · rubric 0.30.0 · scored 2026-12-01
 
 | Facet | Score |
 |---|---|
-| Discoverability | 51.8 |
+| Discoverability | 60.7 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 45.2 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 4.8 |
 | Access clarity | 38.3 |
 
 **Agent readiness 0.0** — human-only
@@ -142,7 +143,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/engrain/](https://apis.io/providers/engrain/).
 
